@@ -5,6 +5,8 @@
 # What is this project about?
 This work is accomplished on top of OpenDaylights [netconf](https://github.com/opendaylight/netconf) project. It extends the netconf northbound server with functionalities described in [draft-ietf-netconf-rfc5277bis-00](https://tools.ietf.org/html/draft-ietf-netconf-rfc5277bis-00) (September 11, 2016) and  [draft-ietf-netconf-yang-push-03](https://tools.ietf.org/html/draft-ietf-netconf-yang-push-03) (June 15, 2016), which includes subscribing to YANG data store push updates and event notifications. The work arose from a three month student research project at Cisco in San Jose, CA.
 
+In addition to this server implementation an augmented [NCClient](https://github.com/MBlahetek/ncclient) was built that is intended to test and demonstrate the functionality of the server.
+
 # How does the high-level architecture look like?
 This image should give you an overview about our high-level architecture. What you can see here, is referring to the regular [[OpenDaylight architecture design|https://www.opendaylight.org/odlboron]] with additional slightly changes. You can still see OpenDaylight with its core functionality as a SDN controller, but you may also recognize some augmentations that are novel. The light-grey colored obstacles, [[YpServer|https://github.com/DarioSchwarzbach/netconf/wiki]] and [[NCClient|https://github.com/MBlahetek/ncclient]], are the augmentations, that our team has implemented.
 
