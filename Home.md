@@ -1,1 +1,4 @@
-Welcome to the netconf wiki!
+# What is this project about?
+This work is accomplished on top of OpenDaylights [netconf](https://github.com/opendaylight/netconf) project. It extends the netconf northbound server with functionalities described in [draft-ietf-netconf-rfc5277bis-00](https://tools.ietf.org/html/draft-ietf-netconf-rfc5277bis-00) (September 11, 2016) and  [draft-ietf-netconf-yang-push-03](https://tools.ietf.org/html/draft-ietf-netconf-yang-push-03) (June 15, 2016), which includes subscribing to YANG data store push updates and event notifications. The work arose from a three month student research project at Cisco in San Jose, CA.
+
+# How does the high-level architecture look like?
