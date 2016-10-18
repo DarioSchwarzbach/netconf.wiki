@@ -1,3 +1,7 @@
+1. [[What is this project about?|https://github.com/DarioSchwarzbach/netconf/wiki#what-is-this-project-about]]  
+2. [[How does the high-level architecture look like?|https://github.com/DarioSchwarzbach/netconf/wiki#how-does-the-high-level-architecture-look-like]]  
+3. [[What steps do I have to perform to get this implementation running?|https://github.com/DarioSchwarzbach/netconf/wiki#what-steps-do-i-have-to-perform-to-get-this-implementation-running]]  
+
 # What is this project about?
 This work is accomplished on top of OpenDaylights [netconf](https://github.com/opendaylight/netconf) project. It extends the netconf northbound server with functionalities described in [draft-ietf-netconf-rfc5277bis-00](https://tools.ietf.org/html/draft-ietf-netconf-rfc5277bis-00) (September 11, 2016) and  [draft-ietf-netconf-yang-push-03](https://tools.ietf.org/html/draft-ietf-netconf-yang-push-03) (June 15, 2016), which includes subscribing to YANG data store push updates and event notifications. The work arose from a three month student research project at Cisco in San Jose, CA.
 
@@ -12,13 +16,10 @@ Do the following steps in the given order to get the extended netconf northbound
 
 ### Outline
 
-1. `git clone https://github.com/DarioSchwarzbach/netconf.git`
-
-2. `mvn clean install -DskipTests`
-
-3. `./karaf/target/assembly/bin/karaf`
-
-4. `feature:install odl-netconf-mdsal`
+1. `git clone https://github.com/DarioSchwarzbach/netconf.git`  
+2. `mvn clean install -DskipTests`  
+3. `./karaf/target/assembly/bin/karaf`  
+4. `feature:install odl-netconf-mdsal`  
 
 ### In detail
 
@@ -29,7 +30,7 @@ Do the following steps in the given order to get the extended netconf northbound
 3. After _Build success_  start your karaf (OpenDaylight distribution) by running the _karaf_ script starting from your upmost _/netconf_ folder: `./karaf/target/assembly/bin/karaf`.
 
 4. When karaf started successfully (progress bar at 100%) do `feature:install odl-netconf-mdsal` to install the netconf northbound server (_odl-netconf-mdsal_) with the included YANG-push support. (Note: Right now the installation of the feature _odl-netconf-all_ before _odl-netconf-mdsal_ will lead to an error and unsuccessful start of the netconf server)
-
+ 
 5. You want to check the current karaf log by typing `log:tail` and look for "YangpushProvider is registered." to make sure the implementation was installed and started successfully.
 
 6. Now you are set to establish periodic or on change YANG-push subscriptions via NCClient or other netconf clients.
@@ -40,12 +41,9 @@ Do the following steps in the given order to get the extended netconf client (NC
 
 ### Outline
 
-1. `git clone https://github.com/MBlahetek/ncclient.git`
-
-2. `python setup.py build`
-
-3. `sudo python setup.py install`
-
+1. `git clone https://github.com/MBlahetek/ncclient.git`  
+2. `python setup.py build`  
+3. `sudo python setup.py install`  
 4. `python examples/YangPushDemo.py`
 
 ### In detail
