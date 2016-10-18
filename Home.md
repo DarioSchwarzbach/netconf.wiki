@@ -3,8 +3,6 @@ This work is accomplished on top of OpenDaylights [netconf](https://github.com/o
 
 # How does the high-level architecture look like?
 ![High-level architecture](https://github.com/DarioSchwarzbach/netconf/blob/master/resources/High_Level_Architecture.png)
-![High-level architecture design](https://github.com/DarioSchwarzbach/netconf/blob/master/resources/High_Level_Architecture_Design.png)
-
 
 
 # What steps do I have to perform to get this implementation running?
