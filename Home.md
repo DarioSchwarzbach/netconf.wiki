@@ -3,6 +3,9 @@ This work is accomplished on top of OpenDaylights [netconf](https://github.com/o
 
 # How does the high-level architecture look like?
 ![High-level architecture](https://github.com/DarioSchwarzbach/netconf/blob/master/resources/High_Level_Architecture.png)
+![High-level architecture design](https://github.com/DarioSchwarzbach/netconf/blob/master/resources/High_Level_Architecture_Design.png)
+
+
 
 # What steps do I have to perform to get this implementation running?
 The whole project consists of two main parts: The extended netconf northbound server and the extended netconf client ([NCClient](https://github.com/MBlahetek/ncclient)) used to test the server implementation. If you just want to use the sole server implementation follow the steps described [[here|https://github.com/DarioSchwarzbach/netconf/wiki#getting-the-netconf-server-running]]. In case you want to use the netconf client as well you want to take a look at another [repository](https://github.com/MBlahetek/ncclient). Nonetheless some basic steps to get the NCClient running are specified [[here|https://github.com/DarioSchwarzbach/netconf/wiki#getting-the-netconf-server-running]]
